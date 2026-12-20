@@ -1,0 +1,18 @@
+@import url("css/abstracts/reset.css");
+@import url("css/abstracts/fonts.css");
+@import url("css/components/header.css");
+@import url("css/components/main.css");
+@import url("css/components/footer.css");
+
+body{
+  font-family: "Gilroy", sans-serif;
+  font-weight: 500;
+  padding: 0 100px;
+  font-size: 11px;
+  color: #73738D;
+}
+
+.visually-hidden{
+  display: none;
+}
+
