@@ -1,0 +1,18 @@
+.page-block {
+  padding-top: 48px;
+  padding-bottom: 56px;
+}
+
+.page-block .container {
+  max-width: 640px;
+}
+
+.page-block h1 {
+  font-size: clamp(26px, 4vw, 36px);
+}
+
+.page-block p {
+  margin: 12px 0 20px;
+  line-height: 1.6;
+  color: var(--muted);
+}
