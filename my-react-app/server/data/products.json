@@ -1,0 +1,236 @@
+[
+  {
+    "id": "1",
+    "title": "Frame pool Intex 366 cm",
+    "category": "Frame Pools",
+    "maker": "Intex",
+    "description": "Steel frame, easy assembly, filter pump included.",
+    "details": "A sturdy steel-frame pool for the whole family. The kit includes a cartridge filter pump, a ladder and a ground cloth so you can start swimming the same day.",
+    "price": 320,
+    "popular": true,
+    "images": ["/images/frame-pool.jpg"],
+    "sizes": ["366 × 76 cm", "427 × 107 cm"],
+    "colors": [
+      { "name": "Aqua", "hex": "#2bb3d6" },
+      { "name": "Navy", "hex": "#14324a" }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Inflatable pool Bestway 305 cm",
+    "category": "Inflatable Pools",
+    "maker": "Bestway",
+    "description": "Quick setup for the family, ideal for small gardens.",
+    "details": "Three quick-inflation rings make this pool ready in minutes. The strong vinyl walls are reinforced for everyday summer use and it folds flat for winter storage.",
+    "price": 180,
+    "popular": true,
+    "images": ["/images/water-pool.jpg"],
+    "sizes": ["305 × 183 × 56 cm", "366 × 201 × 66 cm"],
+    "colors": [
+      { "name": "Sky Blue", "hex": "#4fb3da" },
+      { "name": "Sand", "hex": "#d9c7a3" }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Sand filter pump Hayward",
+    "category": "Filters & Pumps",
+    "maker": "Hayward",
+    "description": "Crystal clear water for pools up to 40 m³.",
+    "details": "A quiet and reliable sand filter system with a six-position valve. It keeps water clear all season and is simple to backwash and maintain.",
+    "price": 540,
+    "popular": true,
+    "images": ["/images/pump.jpg"],
+    "sizes": ["Standard", "Large"],
+    "colors": [
+      { "name": "Grey", "hex": "#8a97a1" },
+      { "name": "White", "hex": "#f4f7f9" }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Robotic cleaner Zodiac",
+    "category": "Cleaners",
+    "maker": "Zodiac",
+    "description": "Cleans floor and walls, programmable timer.",
+    "details": "An independent robotic cleaner that scrubs the floor, walls and waterline. The programmable timer and large filter basket make weekly cleaning effortless.",
+    "price": 890,
+    "popular": true,
+    "images": ["/images/water-pool.jpg"],
+    "sizes": ["Standard", "Large"],
+    "colors": [
+      { "name": "Deep Blue", "hex": "#1b4f72" },
+      { "name": "Graphite", "hex": "#4a4f55" }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Pool cover solar 4×8 m",
+    "category": "Covers",
+    "maker": "Steinbach",
+    "description": "Keeps heat in and debris out.",
+    "details": "A solar cover with air bubbles that warms the water and reduces evaporation. It is light enough for one person to roll out and trim to size.",
+    "price": 95,
+    "popular": false,
+    "images": ["/images/frame-pool.jpg"],
+    "sizes": ["Standard", "Large"],
+    "colors": [
+      { "name": "Aqua", "hex": "#2bb3d6" },
+      { "name": "Silver", "hex": "#c7ced3" }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Water care kit 5 in 1",
+    "category": "Water Care",
+    "maker": "Pentair",
+    "description": "Chlorine, pH minus, algaecide and test strips.",
+    "details": "Everything needed to start the season in one box. The kit covers sanitising, pH correction, algae prevention and weekly water testing.",
+    "price": 60,
+    "popular": true,
+    "images": ["/images/images.jpg"],
+    "sizes": ["Standard", "Large"],
+    "colors": [{ "name": "White", "hex": "#f4f7f9" }]
+  },
+  {
+    "id": "7",
+    "title": "Frame pool Intex 457 cm",
+    "category": "Frame Pools",
+    "maker": "Intex",
+    "description": "Extra room for friends, with a strong steel frame.",
+    "details": "A larger frame pool with a powder-coated steel frame and a flow-control outlet. The included pump is sized for the full water volume.",
+    "price": 420,
+    "popular": false,
+    "images": ["/images/frame-pool.jpg"],
+    "sizes": ["457 × 122 cm", "549 × 132 cm"],
+    "colors": [
+      { "name": "Navy", "hex": "#14324a" },
+      { "name": "Mint", "hex": "#bfe8dd" }
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Inflatable pool Summer Waves 244 cm",
+    "category": "Inflatable Pools",
+    "maker": "Mountfield",
+    "description": "Compact, colourful and ready in minutes.",
+    "details": "A compact inflatable pool for younger swimmers. The soft side walls are comfortable and the drain valve makes emptying quick.",
+    "price": 120,
+    "popular": false,
+    "images": ["/images/water-pool.jpg"],
+    "sizes": ["244 × 152 × 51 cm"],
+    "colors": [
+      { "name": "Coral", "hex": "#ef7f6d" },
+      { "name": "Sky Blue", "hex": "#4fb3da" }
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Cartridge filter pump Bestway",
+    "category": "Filters & Pumps",
+    "maker": "Bestway",
+    "description": "A simple cartridge filter for smaller pools.",
+    "details": "This compact cartridge pump is easy to install on most above-ground pools. The replaceable cartridge traps fine debris and is rinsed in minutes.",
+    "price": 210,
+    "popular": false,
+    "images": ["/images/pump.jpg"],
+    "sizes": ["2.5 m³/h", "5.7 m³/h"],
+    "colors": [
+      { "name": "Grey", "hex": "#8a97a1" },
+      { "name": "White", "hex": "#f4f7f9" }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Robotic cleaner Fluidra",
+    "category": "Cleaners",
+    "maker": "Fluidra",
+    "description": "Quiet cleaning with a fine dual filter.",
+    "details": "A quiet robotic cleaner with two filter cartridges for fine and coarse debris. It climbs walls and works through a weekly schedule.",
+    "price": 760,
+    "popular": false,
+    "images": ["/images/water-pool.jpg"],
+    "sizes": ["Standard"],
+    "colors": [
+      { "name": "Teal", "hex": "#1c8f9e" },
+      { "name": "Charcoal", "hex": "#3c4147" }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Pool cover winter Zodiac",
+    "category": "Covers",
+    "maker": "Marimex",
+    "description": "Protects the pool through the cold season.",
+    "details": "A reinforced winter cover with a tight perimeter. It keeps leaves and rain out and helps prevent algae growth while the pool is closed.",
+    "price": 140,
+    "popular": false,
+    "images": ["/images/water-pool.jpg"],
+    "sizes": ["4 × 8 m", "5 × 10 m"],
+    "colors": [
+      { "name": "Deep Blue", "hex": "#1b4f72" },
+      { "name": "Grey", "hex": "#8a97a1" }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Chlorine tablets 5 kg",
+    "category": "Water Care",
+    "maker": "Kokido",
+    "description": "Slow-release tablets for steady sanitising.",
+    "details": "Slow-dissolving chlorine tablets that keep the water sanitised for longer. Suitable for floating dispensers and inline feeders.",
+    "price": 45,
+    "popular": true,
+    "images": ["/images/images.jpg"],
+    "sizes": ["Standard", "Large"],
+    "colors": [{ "name": "White", "hex": "#f4f7f9" }]
+  },
+  {
+    "id": "13",
+    "title": "Pool ladder stainless steel",
+    "category": "Accessories",
+    "maker": "Speck",
+    "description": "Safe entry and exit with anti-slip steps.",
+    "details": "A corrosion-resistant stainless steel ladder with anti-slip steps. The flared base keeps it stable and the handrails are easy to grip.",
+    "price": 130,
+    "popular": false,
+    "images": ["/images/water-main.jpg"],
+    "sizes": ["122 cm", "132 cm"],
+    "colors": [
+      { "name": "Silver", "hex": "#c7ced3" },
+      { "name": "Navy", "hex": "#14324a" }
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Solar shower 20 L",
+    "category": "Accessories",
+    "maker": "Gre",
+    "description": "Warm outdoor showers without electricity.",
+    "details": "A freestanding solar shower with a 20 or 40 litre tank. The black tank absorbs the sun and provides a warm rinse after a swim.",
+    "price": 85,
+    "popular": false,
+    "images": ["/images/water-main.jpg"],
+    "sizes": ["20 L", "40 L"],
+    "colors": [
+      { "name": "Charcoal", "hex": "#3c4147" },
+      { "name": "Mint", "hex": "#bfe8dd" }
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Pool cover roller 4 m",
+    "category": "Accessories",
+    "maker": "Steinbach",
+    "description": "Rolls covers away in one smooth move.",
+    "details": "A stable aluminium roller with a hand crank that keeps solar and winter covers tidy. The wheels make it easy to move along the pool edge.",
+    "price": 70,
+    "popular": false,
+    "images": ["/images/water-main.jpg"],
+    "sizes": ["3.6 m", "4.5 m"],
+    "colors": [
+      { "name": "Silver", "hex": "#c7ced3" },
+      { "name": "Graphite", "hex": "#4a4f55" }
+    ]
+  }
+]
