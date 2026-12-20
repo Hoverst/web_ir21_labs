@@ -1,0 +1,51 @@
+@import url("css/abstracts/reset.css");
+@import url("css/abstracts/fonts.css");
+@import url("css/components/header.css");
+@import url("css/components/main.css");
+@import url("css/components/footer.css");
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+body{
+  font-family: "Gilroy", sans-serif;
+  font-weight: 500;
+  padding: 0 100px;
+  font-size: 11px;
+  color: #73738D;
+}
+
+.visually-hidden{
+  display: none;
+}
+
+.container {
+  max-width: 1440px; 
+  margin: 0 auto; 
+  padding: 0 15px; 
+  width: 100%; 
+}
+
+@media (max-width: 1024px) {
+  body {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 0 16px;
+  }
+
+  .container {
+    padding: 0 8px;
+  }
+}
+
