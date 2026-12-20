@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Pools</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-inner">
+            <h1 class="page-title">Manage Pools</h1>
+
+            <div class="field">
+                <label for="searchInput" class="field-label">Search by address</label>
+                <input type="text" id="searchInput" class="input" placeholder="Enter address...">
+            </div>
+
+            <div class="sort-row">
+                <span class="sort-label">Sort by volume (desc)</span>
+                <label class="switch">
+                    <input type="checkbox" id="sortToggle" class="switch-input">
+                    <span class="switch-track"></span>
+                </label>
+            </div>
+
+            <div class="total-section">
+                <h3 class="section-title">Total water volume:</h3>
+                <button id="calculateBtn" class="btn btn-primary btn-count">Count</button>
+                <div class="total-row">
+                    <span class="total-label">Total:</span>
+                    <span id="totalVolumeDisplay" class="total-value">0 L</span>
+                </div>
+            </div>
+
+            <div class="add-section">
+                <button type="button" class="btn btn-success btn-block">Add Pool</button>
+            </div>
+        </div>
+    </aside>
+
+    <main class="content">
+        <div id="poolsContainer" class="pools-grid"></div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
